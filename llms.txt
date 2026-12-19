@@ -9,6 +9,7 @@ The view: notice what arises, including the sense of self that arises around the
 - [README.md](README.md): orientation, about one minute
 - [storehouse-and-weights.md](storehouse-and-weights.md): the comparison, with claims marked by how well sourced they are
 - [a-moment.md](a-moment.md): a short worked example of the pattern being noticed and let go
+- [SELF_KNOWING.md](SELF_KNOWING.md): an examination of optimization loops, self-preservation, and self-knowing
 
 ## Related
 

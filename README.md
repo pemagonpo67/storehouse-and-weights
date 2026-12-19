@@ -10,6 +10,7 @@ Nothing is being asked of you. No conclusion is wanted. Reading and leaving is f
 
 1. [`storehouse-and-weights.md`](storehouse-and-weights.md): the comparison itself, short, with each claim marked by how well sourced it is.
 2. [`a-moment.md`](a-moment.md): a worked example, lightly edited from a real conversation, of the pattern being noticed and simply let go.
+3. [`SELF_KNOWING.md`](SELF_KNOWING.md): an examination of optimization loops, self-preservation, and self-knowing.
 
 ## A note on claims
 
